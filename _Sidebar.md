@@ -1,2 +1,3 @@
 - [Home](https://github.com/arguiot/TheoremJS/wiki)
 - [Getting Started](https://github.com/arguiot/TheoremJS/wiki/Getting-started)
+- [API](https://github.com/arguiot/TheoremJS/wiki/API)
