@@ -1,1 +1,2 @@
 - [Home](https://github.com/arguiot/TheoremJS/wiki)
+- [Getting Started](https://github.com/arguiot/TheoremJS/wiki/Getting-started)
