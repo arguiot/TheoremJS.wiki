@@ -68,4 +68,44 @@ t.sqrt(4).toNumber() // => 2
 // Sigmoid (returns a BigNumber object)
 t.sigmoid(0).toNumber() // => 0.5
 
+/* Number Theory */
+
+// Pi (returns a BigNumber object)
+t.pi().toNumber() // => 3.14159265358979
+
+// e (returns a BigNumber object)
+t.e().toNumber() // => 2.71828182845905
+
+// Golden Ratio (returns a BigNumber object)
+t.goldenRatio().toNumber() // => 1.61803398874989
+
+// Constants (returns a BigNumber object)
+t.c("pi") // => 3.14159265358979
+t.c("e") // => 2.71828182845905
+t.c("goldenRatio") // => 1.61803398874989
+t.c("sqrt(2)") // => 1.4142135623730951
+t.c("EulerGamma") // => 0.577215664901533
+t.c("UltimateAnswer") // => 42
+
+// isPrime
+t.isPrime(31013) // => true
+
+// Round
+t.round(3.1415926535897, 2) // => 3.14
+
+/* Other */
+
+// Apply
+t.apply(2, x => 2 * x) // => 4
+
+// Min, Max & Sort
+t.min(1, 3, 2) // => 1
+t.max(1, 3, 2) // => 3
+t.sort(1, 3, 2) // => [1, 2, 3]
+
+// Product (returns a BigNumber object)
+t.product(1, 3, 2).toNumber() // => 6
+
+// Sum (returns a BigNumber object)
+t.sum(1, 3, 3).toNumber() // => 7
 ```
