@@ -1,5 +1,5 @@
 # List of functions
-This a temporary document.
+This a temporary document. ( A lot of functions are missing, check out our test file or our code to have a better idea of TheoremJS)
 ```js
 const t = require("theorems.js")
 /* List of functions */
