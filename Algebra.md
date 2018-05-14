@@ -33,6 +33,15 @@ Same as `derivative` but for integrals:
 ```js
 t.integrate(t.polynomial(1, -1, -1) // f(x) = x^3/3 - x^2/2 - x + 0 => TheoremJS polynomial object
 ```
+## Gradient
+You can get the gradient using 2 points like that:
+```js
+t.gradient({
+	2: 3
+}, {
+	6: 8
+})
+```
 # Solve Equations (brute-force)
 > Will work for any functions
 You can solve an equation like `f(x) = y` using `numeralSolve`:
