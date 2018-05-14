@@ -40,7 +40,7 @@ t.gradient({
 	2: 3
 }, {
 	6: 8
-})
+}) // => 1.25
 ```
 # Solve Equations (brute-force)
 > Will work for any functions
