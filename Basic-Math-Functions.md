@@ -3,7 +3,7 @@ You can use the factorial function like this:
 ```js
 t.factorial(5) // 120 => BigNumber
 ```
-# Pow
+# [Power](https://en.wikipedia.org/wiki/Exponentiation)
 It will take any number `n` to the power `x` (so we have `n^x`):
 ```js
 t.pow(4, 2) // 16 => BigNumber
