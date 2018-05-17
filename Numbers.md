@@ -57,4 +57,7 @@ t.goldenRatio() // 1.618033988749895 => BigNumber
 > Note that you can't compute more than 15 digits of the golden ratio, because of a BigNumber limitation.
 
 # Is Prime
-You can check pretty efficiently if a number is prime or not
+You can check pretty efficiently if a number is prime or not like that:
+```js
+t.isPrime(2011) // true
+```
