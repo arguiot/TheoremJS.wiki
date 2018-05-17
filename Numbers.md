@@ -30,16 +30,52 @@ t.c("e", 4) // 2.7182 => BigNumber
 ```
 These are all the constants:
 
-| Name           | Value      |
-| -------------- | ---------- |
-| pi             | 3.14159265 |
-| e              | 2.71828182 |
-| sqrt(2)        | 1.41421356 |
-| goldenRatio    | 1.61803398 |
-| EulerGamma     | 0.57721566 |
-| UltimateAnswer | 42         |
+| Name                     | Value          |
+| ------------------------ | -------------- |
+| alphaParticleMass        | 6.64465675e-27 |
+| atomicMass               | 1.66053892e-27 |
+| Avogadro                 | 6.02214129e23  |
+| Boltzmann                | 1.3806488e-23  |
+| conductanceQuantum       | 7.74809173e-5  |
+| e                        | 2.71828182     |
+| earth-moon               | 384401         |
+| earth-sun                | 1.496e8        |
+| earthMass                | 5.974e+24      |
+| earthRadius              | 6378           |
+| electric                 | 8.854187e-12   |
+| electronMass             | 9.10938291e-31 |
+| elementaryCharge         | 1.60217656e-19 |
+| EulerGamma               | 0.57721566     |
+| Faraday                  | 96485.3365     |
+| fineStructure            | 7.29735256e-3  |
+| goldenRatio              | 1.61803398     |
+| gravity                  | 9.80665        |
+| inverseFineStructure     | 137.035999     |
+| magnetic                 | 12.5663706e-7  |
+| magneticFluxQuantum      | 2.06783375e-15 |
+| molarGas                 | 8.3144621      |
+| moonMass                 | 7.348e22       |
+| moonRadius               | 1738           |
+| neutronMass              | 1.67492735e-27 |
+| NewtonGravitation        | 6.67384e-11    |
+| pi                       | 3.14159265     |
+| Planck                   | 6.62606957e-34 |
+| proton-electronMassRatio | 1836.15267     |
+| proton-neutronMassRatio  | 0.99862347     |
+| protonMass               | 1.67262177e-27 |
+| Rydberg                  | 10973731.5     |
+| speedOfLight             | 299792458      |
+| speedOfSound             | 340.27         |
+| sqrt(2)                  | 1.41421356     |
+| Stefan-Boltzmann         | 5.670373e-8    |
+| sunMass                  | 1.989e30       |
+| sunRadius                | 695500         |
+| TheRockMass              | 124.737901     |
+| ThomsonCrossSection      | 0.66524587e-28 |
+| UltimateAnswer           | 42             |
+| zeroKelvin               | -273.15        |
 
-> All constants are stored with 250 digits
+> Constants have a precision limit of 250 digits
 
 ## Compute constants
 You can compute constants such as `pi`, `e` or the `goldenRatio`. Computing these value may take a lot more time.
