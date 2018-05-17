@@ -61,3 +61,9 @@ You can check pretty efficiently if a number is prime or not like that:
 ```js
 t.isPrime(2011) // true
 ```
+> If your number is superior to `Number.MAX_SAFE_INTEGER`, it won't work
+## Least Factor
+You can get the least factor (that is not 1) of any number `n` inferior to `Number.MAX_SAFE_INTEGER` like:
+```js
+t.leastFactor(50) // 2 => BigNumber
+```
