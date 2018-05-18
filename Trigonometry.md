@@ -35,7 +35,7 @@ TheoremJS uses radian, so to convert degrees to them, you'll need to do this:
 t.deg2rad(90) // pi / 2 => BigNumber
 ```
 You can also to the opposite:
-```
+```js
 t.rad2deg(t.pi().div(2)) // 90 => BigNumber
 ```
 
