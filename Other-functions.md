@@ -20,3 +20,19 @@ t.product(5, 6, 12, 8) // 2880 => BigNumber
 ```js
 t.sum(5, 6, 12, 8) // 31 => BigNumber
 ```
+
+# Convert to base
+You can convert any number `n` in base 10 to any other base.
+
+Example:
+```js
+t.convertToBase(10, 2) // '1010'
+
+t.convertToBase(1200, 64) // 'iM'
+```
+
+# To Base 10
+This function is like the opposite of the function above.
+```js
+t.toBase10('iM', 64) // 1200 => BigNumber
+```
