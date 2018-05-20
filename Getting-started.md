@@ -22,3 +22,8 @@ In your script:
 ```js
 const t = new TheoremJS()
 ```
+# Configuration
+Access to the BigNumber configuration like that:
+```js
+t.config(OBJ) // => BigNumber.config(OBJ)
+```
