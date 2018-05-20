@@ -89,3 +89,13 @@ You can get the least factor (that is not 1) of any number `n` inferior to `Numb
 ```js
 t.leastFactor(50) // 2 => BigNumber
 ```
+## Prime factorization
+You can get a list of prime factors that compose any number `n` less than `Number.MAX_SAFE_INTEGER` like that:
+```js
+t.primeFactors(100) // [2, 2, 5, 5] => [BigNumber]
+```
+## Prime Pi
+You can get the number of primes below any number `n` less than `Number.MAX_SAFE_INTEGER` like that:
+```js
+t.primePi(100) // 25 => BigNumber
+```
