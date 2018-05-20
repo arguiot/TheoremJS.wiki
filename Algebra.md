@@ -28,6 +28,11 @@ You can easily get the derivative of any polynomials using `derivative`:
 ```js
 t.derivate(t.polynomial(1, -1, -1)) // f(x) = 2x - 1 => TheoremJS polynomial object
 ```
+### [Slope](https://en.wikipedia.org/wiki/Slope)
+You can get the slope of a function at any number `x` like that:
+```js
+t.slope(t.f("x", "x ** 2"), 2) // 4 => BigNumber
+```
 ## [Integrals](https://en.wikipedia.org/wiki/Integral)
 Same as `derivative` but for integrals:
 ```js
