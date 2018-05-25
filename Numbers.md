@@ -99,3 +99,8 @@ You can get the number of primes below any number `n` less than `Number.MAX_SAFE
 ```js
 t.primePi(100) // 25 => BigNumber
 ```
+## nth Prime
+Get the nth prime like that:
+```js
+t.nPrime(10) // 29 => BigNumber
+```
