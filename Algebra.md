@@ -3,6 +3,11 @@ In order to create a function, you'll need to use the `f` function like that:
 ```js
 const f = t.f("x", "2*x+1") // => TheoremJS function object
 ```
+You can also create function using real JS code:
+```js
+const f = t.f(x => 2*x + 1) // => TheoremJS function object
+```
+
 You can "run" these functions (or polynomials) using `run`:
 ```js
 t.run(f, 5) // = 11
