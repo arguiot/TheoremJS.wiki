@@ -5,6 +5,7 @@
     - [Algebra](https://github.com/arguiot/TheoremJS/wiki/Algebra)
     - [Array Manipulation](https://github.com/arguiot/TheoremJS/wiki/Array-Manipulation)
     - [Basic Math functions](https://github.com/arguiot/TheoremJS/wiki/Basic-Math-Functions)
+    - [Cryptography](https://github.com/arguiot/TheoremJS/wiki/Cryptography)
     - [Fractions](https://github.com/arguiot/TheoremJS/wiki/Fractions)
     - [Generators](https://github.com/arguiot/TheoremJS/wiki/Generators)
     - [Numbers](https://github.com/arguiot/TheoremJS/wiki/Numbers)
