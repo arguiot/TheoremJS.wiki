@@ -42,7 +42,7 @@ TheoremJS can help you convert units using the `t.units` or the `t.convert` meth
 - Speed
   * `m/s`
   * `km/h`
-  * `m/h`
+  * `m/h` ⚠️ Miles / h not meters / h
   * `knot`
   * `ft/s`
 - Temperature
@@ -73,3 +73,14 @@ TheoremJS can help you convert units using the `t.units` or the `t.convert` meth
   * `km3`
   * `gal`
   * `floz`
+
+# Example
+```js
+t.units(3, "volume", "l", "mm3") // 3e+6 => BigNumber
+
+t.convert(5, "area", "mi2", "km2") // ~ 12.95 => BigNumber
+
+t.units(1, "speed", "m/s", "km/h") // 3.6 => BigNumber
+
+t.convert(20, "speed", "m/h", "km/h") // ~ 32.19 => BigNumber
+```
