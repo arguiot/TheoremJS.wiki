@@ -13,7 +13,7 @@ const t = require("theorem.js");
 At the end of your `<body>` tag:
 ```html
 <!-- BigNumber -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/bignumber.js/7.1.0/bignumber.min.js" charset="utf-8"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bignumber.js/7.2.1/bignumber.min.js" charset="utf-8"></script>
 <!-- TheoremJS -->
 <script src="https://unpkg.com/theorem.js" charset="utf-8"></script>
 <!-- Your scripts -->
