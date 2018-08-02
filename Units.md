@@ -28,3 +28,14 @@ TheoremJS can help you convert units using the `t.units` or the `t.convert` meth
   * `li`
   * `au`
   * `ly`
+- Mass
+  * `mg`
+  * `cg`
+  * `dg`
+  * `g`
+  * `dag`
+  * `hg`
+  * `kg`
+  * `t`
+  * `oz`
+  * `lb`
