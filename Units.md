@@ -13,3 +13,18 @@ TheoremJS can help you convert units using the `t.units` or the `t.convert` meth
   * `ft2`
   * `yd2`
   * `mi2`
+- Distance / Length
+  * `mm` 
+  * `cm` 
+  * `dm`
+  * `m`
+  * `dam`
+  * `hm`
+  * `km`
+  * `yd`
+  * `ft`
+  * `mi`
+  * `in`
+  * `li`
+  * `au`
+  * `ly`
