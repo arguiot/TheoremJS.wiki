@@ -45,3 +45,16 @@ TheoremJS can help you convert units using the `t.units` or the `t.convert` meth
   * `m/h`
   * `knot`
   * `ft/s`
+- Temperature
+  * `c`
+  * `f`
+  * `k`
+- Time
+  * `ms`
+  * `s`
+  * `m`
+  * `h`
+  * `d`
+  * `w`
+  * `mo`
+  * `y`
