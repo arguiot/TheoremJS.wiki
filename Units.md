@@ -25,9 +25,9 @@ TheoremJS can help you convert units using the `t.units` or the `t.convert` meth
   * `ft`
   * `mi`
   * `in`
-  * `li`
-  * `au`
-  * `ly`
+  * `li` 
+  * `au` Astronomical unit
+  * `ly` Light year
 - Mass
   * `mg`
   * `cg`
@@ -39,3 +39,9 @@ TheoremJS can help you convert units using the `t.units` or the `t.convert` meth
   * `t`
   * `oz`
   * `lb`
+- Speed
+  * `m/s`
+  * `km/h`
+  * `m/h`
+  * `knot`
+  * `ft/s`
