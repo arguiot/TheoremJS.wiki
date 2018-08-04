@@ -12,4 +12,5 @@
     - [Random](https://github.com/arguiot/TheoremJS/wiki/Random)
     - [Statistics](https://github.com/arguiot/TheoremJS/wiki/Stats)
     - [Trigonometry](https://github.com/arguiot/TheoremJS/wiki/Trigonometry)
+    - [Units](https://github.com/arguiot/TheoremJS/wiki/Units)
     - [Other functions](https://github.com/arguiot/TheoremJS/wiki/Other-functions)
