@@ -41,3 +41,10 @@ t.reshape(t.range(10), 2) /* => [
     [10]
 ]) */
 ```
+
+# `reverse`
+This function is almost the same as the native [Array.prototype.reverse()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse) function, but it's not destructive.
+
+```js
+t.reverse([1, 2, 3]) // [3, 2, 1]
+```
