@@ -32,3 +32,45 @@ const b = t.complex(3, -5)
 
 a.div(b).toString() //= "-0.26470588235294117647 + 0.55882352941176470588i"
 ```
+
+# `exp`
+This will return the exponential of a complex number. (You can also do it by using `t.exp`)
+```js
+t.complex(2, 3).exp().toString() //= "-7.31511009490109891372481413925 + 1.04274365623590274091988122355i"
+```
+
+# `ln` and `log(base)`
+```js
+t.complex(2, 3).ln().toString() //= "1.28247380404213 + 0.982793723247329i"
+t.complex(100, 0).log(10).toString() //= "1.99992155781462 + 0i"
+```
+
+# `minus`
+```js
+t.complex(3, -4).minus(t.complex(2, 4)) //= t.complex(1, -8)
+```
+
+# `negated`
+This will multiply the complex number by `t.complex(-1, -1)`
+```js
+t.complex(2, 3).negated() //= t.complex(-2, -3)
+```
+
+# `plus`
+```js
+t.complex(18, -12).plus(t.complex(-3, 2)) //= t.complex(15, -10)
+```
+
+# `pow`
+Will elevate any complex `a` to complex power `b`
+```js
+const a = t.complex(3, 2)
+const b = t.complex(4, -2)
+
+a.pow(b).toString() //= "535.424019276695978424428817368 - 115.76768825678578727266368994i"
+```
+
+# `times` or `multipliedBy`
+```js
+t.complex(2, 3).times(t.complex(4, 5)) //= t.complex(-7, 22)
+```
