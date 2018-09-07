@@ -32,7 +32,13 @@ const b = t.complex(3, -5)
 
 a.div(b).toString() //= "-0.26470588235294117647 + 0.55882352941176470588i"
 ```
+# `eq` or `equal`
+```js
+const a = t.complex(2, 3)
+const b = t.complex(3, 3).minus(t.complex(1, 0)
 
+a.eq(b) //= true
+```
 # `exp`
 This will return the exponential of a complex number. (You can also do it by using `t.exp`)
 ```js
