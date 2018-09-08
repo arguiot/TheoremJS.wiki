@@ -65,18 +65,19 @@ These are all the constants:
 
 ## Compute constants
 You can compute constants such as `pi`, `e` or the `goldenRatio`. Computing these value may take a lot more time.
-For example, computing 1000 digits of pi took me around 19 seconds on my MacBook Pro.
+
+<del>For example, computing 1000 digits of pi took me around 19 seconds on my MacBook Pro.</del>
+
+In `v1.2.0` you can't choose how much digits you want to compute. All constants will return a 15 digit number.
 
 Here is how you use it:
 ```js
-t.pi() // 3.1415926535897932408 => BigNumber
-t.pi(4) // 3.14159264 => BigNumber
+t.pi // 3.1415926535897932408 => BigNumber
 
-t.e() // 2.71828182845904523536 => BigNumber
+t.e // 2.71828182845904523536 => BigNumber
 
-t.goldenRatio() // 1.618033988749895 => BigNumber
+t.goldenRatio // 1.618033988749895 => BigNumber
 ```
-> Note that you can't compute more than 15 digits of the golden ratio, because of a BigNumber limitation.
 
 # Is Prime
 You can check pretty efficiently if a number is prime or not like that:
