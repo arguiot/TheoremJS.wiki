@@ -23,6 +23,15 @@ List of all functions:
 - tan
 - tanh
 
+# Complex support
+The following functions will accept and return complex numbers:
+- cos
+- sin
+- tan
+- cosh
+- sinh
+- tanh
+
 # Angle to Vector
 You can transform any angle to a vector using `t.angle2Vec`:
 ```js
