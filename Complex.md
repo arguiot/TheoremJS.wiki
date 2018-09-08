@@ -50,6 +50,7 @@ t.complex(2, 3).exp().toString() //= "-7.31511009490109891372481413925 + 1.04274
 t.complex(2, 3).ln().toString() //= "1.28247380404213 + 0.982793723247329i"
 t.complex(100, 0).log(10).toString() //= "1.99992155781462 + 0i"
 ```
+_You can also use `t.ln` and `t.log`_
 
 # `minus`
 ```js
