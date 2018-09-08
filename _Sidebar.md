@@ -9,6 +9,7 @@
     - [Fractions](https://github.com/arguiot/TheoremJS/wiki/Fractions)
     - [Generators](https://github.com/arguiot/TheoremJS/wiki/Generators)
     - [Numbers](https://github.com/arguiot/TheoremJS/wiki/Numbers)
+    - [Complex Numbers](https://github.com/arguiot/TheoremJS/wiki/Complex)
     - [Random](https://github.com/arguiot/TheoremJS/wiki/Random)
     - [Statistics](https://github.com/arguiot/TheoremJS/wiki/Stats)
     - [Trigonometry](https://github.com/arguiot/TheoremJS/wiki/Trigonometry)
