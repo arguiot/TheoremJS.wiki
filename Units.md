@@ -28,6 +28,7 @@ TheoremJS can help you convert units using the `t.units` or the `t.convert` meth
   * `li` 
   * `au` Astronomical unit
   * `ly` Light year
+  * `Nm` Nautical mile
 - Mass
   * `mg`
   * `cg`
