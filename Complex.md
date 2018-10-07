@@ -89,3 +89,9 @@ a.pow(b).toString() //= "535.424019276695978424428817368 - 115.76768825678578727
 ```js
 t.complex(2, 3).times(t.complex(4, 5)) //= t.complex(-7, 22)
 ```
+## To String
+```js
+t.complex(1, 1).toString() // "1 + 1i"
+t.i.toString()             // "0 + 1i"
+t.complex(2)               // "2 + 0i"
+```
